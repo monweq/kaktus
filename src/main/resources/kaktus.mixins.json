@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "net.kaktus.mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["AbstractClientPlayerMixin", "PlayerInfoMixin", "PlayerMixin", "PlayerTabOverlayMixin", "ChatComponentMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "kaktus",
+  "version": "${version}",
+  "name": "KAKTUS",
+  "description": "Client-only /skin, /name and /hackcheck.",
+  "environment": "client",
+  "entrypoints": { "client": ["net.kaktus.mod.KaktusClient"] },
+  "mixins": ["kaktus.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
